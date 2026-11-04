@@ -1,0 +1,193 @@
+*{
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    font-family: arial, HELVETICA, sans-serif;
+}
+.container{
+    width: 80%;
+    margin-inline :auto;
+    
+
+}
+@media  (max-width: 768px){
+    .container{
+        width: 90%;
+    }
+}
+/* navbar-box */
+
+.h1{
+    background-color: #18392f;
+}
+.navbar-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-box .menu{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.navbar-box .menu li {
+    list-style-type: none;
+}
+.navbar-box .menu li a{
+    text-decoration: none;
+    color: #000;
+    
+}
+@MEDIA (max-width: 768px){
+    .navbar-box .menu{
+        Position: Fixed;
+        BOTTOM: 0;
+        Left: 50%;
+        Transform: translateX(-50%);
+        Gap: 20px;
+        Background-Color: #18392f;
+        padding: 20px;
+        border-radius: 20px 20px 0 0;
+        backdrop-filter: blur(10px);
+    }
+}
+.navbar-box .menu li a:hover{
+    color: gold;
+    transition: 0.3s;
+}
+
+@media (max-witdh:475px){
+    .navbar-box .menu{
+        gap: 10px;
+    }
+}
+.hero{
+    background-image:
+    url("file:///C:/Users/Bismillah/Downloads/Matapenasalamah%20Scholarly%20Emblem.png");
+    width: 100%;
+    min-height: 85vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: #000000;
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+
+
+.proyek{
+    width: 100%;
+    min-height: 100vh;
+    margin-bottom: 70px;
+}
+
+.proyek .container > h1{
+    text-align: center;
+    margin-block: 50px;
+    font-size: 40px;
+}
+ 
+.proyek-box{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.proyek-box img {
+    width: 100%;
+    height: 350px;
+    border-top-left-radius: 10px;
+    border-top-right-radius:10px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.proyek-box .desc{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.proyek-box .box{
+    padding: 20px;
+    box-shadow: 0 0 10px black (0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.proyek-box .desc a {
+    text-decoration: none;
+    color: white;
+    background-color: #18392f;
+    padding: 10px;
+    border-radius:5px ;
+    transform: all 0,3s ease;
+}
+
+.proyek-box .desc a:hover{
+    background-color: gold;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 992px){
+    .proyek-box{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 575px){
+    .proyek-box{
+        grid-template-columns: 1fr;
+    }
+}
+ 
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #18392f;
+    color: whitesmoke;
+    padding: 30px;
+}
+
+footer p span{
+    font-weight: bold;
+}
+
+footer .social{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+footer .social a{
+    
+    color: whitesmoke;
+    font-size: 40px;
+}
+
+footer .social a:hover{
+    color: gold;
+    transition: 0.3s;
+}
+
+@media (max-width: 575px){
+    footer{
+        flex-direction: column;
+        gap: 50px;
+    }
+
+
+    footer p{
+        order: 2;
+    }
+
+    footer .social{
+        order: 1;
+    }
+}
+
+
